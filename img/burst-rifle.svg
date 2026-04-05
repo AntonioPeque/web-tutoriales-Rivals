@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 32" width="128" height="64" shape-rendering="crispEdges">
+  <!-- Burst Rifle - Pixel Art -->
+  <!-- Stock -->
+  <rect x="2" y="12" width="4" height="8" fill="#8B6914"/>
+  <rect x="6" y="10" width="4" height="10" fill="#A0781E"/>
+  <rect x="6" y="20" width="6" height="4" fill="#8B6914"/>
+  <!-- Body -->
+  <rect x="10" y="10" width="20" height="8" fill="#555566"/>
+  <rect x="10" y="8" width="20" height="2" fill="#666677"/>
+  <!-- Magazine -->
+  <rect x="22" y="18" width="6" height="8" fill="#444455"/>
+  <rect x="20" y="18" width="2" height="6" fill="#555566"/>
+  <!-- Barrel -->
+  <rect x="30" y="11" width="16" height="4" fill="#666677"/>
+  <rect x="30" y="15" width="12" height="2" fill="#555566"/>
+  <!-- Muzzle -->
+  <rect x="46" y="10" width="8" height="6" fill="#777788"/>
+  <rect x="54" y="11" width="4" height="4" fill="#888899"/>
+  <!-- Sight -->
+  <rect x="16" y="6" width="2" height="4" fill="#ff6ec7"/>
+  <rect x="14" y="4" width="6" height="2" fill="#ff6ec7"/>
+  <!-- Burst indicator dots -->
+  <rect x="58" y="10" width="2" height="2" fill="#ffe156"/>
+  <rect x="58" y="13" width="2" height="2" fill="#ffe156"/>
+  <rect x="58" y="16" width="2" height="2" fill="#ffe156"/>
+</svg>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="El Rey de los Tutoriales de Videojuegos - Tutoriales y guias para tus juegos favoritos, por Antonio Peque">
+  <title>El Rey de los Tutoriales de Videojuegos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        🎮 <span>El Rey</span> de los Tutoriales
+      </a>
+      <button class="nav__toggle" aria-label="Abrir menu" id="navToggle">☰</button>
+      <nav>
+        <ul class="nav__list" id="navList">
+          <li><a href="index.html" class="nav__link nav__link--active">Inicio</a></li>
+          <li><a href="tutoriales.html" class="nav__link">Tutoriales</a></li>
+          <li><a href="guias.html" class="nav__link">Guias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <main class="main">
+    <section class="hero">
+      <h1 class="hero__title">El Rey de los<br>Tutoriales de Videojuegos</h1>
+      <p class="hero__subtitle">Tutoriales y guias para dominar tus juegos favoritos desde iPad y movil</p>
+      <p class="hero__author">por Antonio Peque</p>
+    </section>
+
+    <!-- ========== ULTIMOS TUTORIALES ========== -->
+    <section class="section">
+      <h2 class="section__title">Ultimos Tutoriales</h2>
+      <p class="section__description">Los tutoriales mas recientes para que no te pierdas nada.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #2e1a2e, #691b50); display:flex; align-items:center; justify-content:center; font-size:40px;">💣</div>
+          <div class="card__body">
+            <span class="card__tag">Trucos</span>
+            <h3 class="card__title">Granada Boost: Propulsate por los Aires</h3>
+            <p class="card__desc">Usa la explosion de tu granada para salir volando. Tutorial con video incluido.</p>
+            <a href="tutoriales/granada-boost.html" class="card__link">Ver tutorial + video →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #1a1a2e, #2d1b69); display:flex; align-items:center; justify-content:center; font-size:40px;">🏃</div>
+          <div class="card__body">
+            <span class="card__tag">Movimiento</span>
+            <h3 class="card__title">Como Moverte Como un Pro en Rivals</h3>
+            <p class="card__desc">Domina el slide-jump y las tecnicas de movimiento avanzado para ser un blanco imposible.</p>
+            <a href="tutoriales/movimiento-pro.html" class="card__link">Leer tutorial →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #1a2e1a, #1b6929); display:flex; align-items:center; justify-content:center; font-size:40px;">🔫</div>
+          <div class="card__body">
+            <span class="card__tag">Armas</span>
+            <h3 class="card__title">Las Mejores Armas de Rivals</h3>
+            <p class="card__desc">Tier list actualizada con las mejores armas del juego y como usarlas.</p>
+            <a href="tutoriales/mejores-armas.html" class="card__link">Leer tutorial →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== ULTIMAS GUIAS ========== -->
+    <section class="section">
+      <h2 class="section__title">Ultimas Guias</h2>
+      <p class="section__description">Guias completas paso a paso para completar tus juegos al 100%.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #1a1a2e, #4a1b69); display:flex; align-items:center; justify-content:center; font-size:40px;">👾</div>
+          <div class="card__body">
+            <span class="card__tag card__tag--guia">Personajes</span>
+            <h3 class="card__title">Mejores Personajes para Empezar</h3>
+            <p class="card__desc">Alpha, Nova, Blaze, Viper... descubre cual es el mejor personaje para tu estilo de juego.</p>
+            <a href="tutoriales/personajes-principiantes.html" class="card__link">Leer guia →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__img" style="background: linear-gradient(135deg, #2e2e1a, #69631b); display:flex; align-items:center; justify-content:center; font-size:40px;">🎒</div>
+          <div class="card__body">
+            <span class="card__tag card__tag--guia">Loadout</span>
+            <h3 class="card__title">El Mejor Loadout para Empezar</h3>
+            <p class="card__desc">Que armas y equipo usar en tus primeras partidas. AR + Exogun + Dagas = combo ganador.</p>
+            <a href="tutoriales/loadout-principiante.html" class="card__link">Leer guia →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MI ========== -->
+    <section class="section">
+      <div class="about">
+        <h2 class="about__title">👾 Sobre Mi</h2>
+        <p class="about__text">
+          ¡Hola! Soy Antonio Peque, un apasionado de los videojuegos.
+          En esta web encontraras tutoriales y guias para que puedas
+          disfrutar al maximo de tus juegos favoritos. ¡Bienvenido
+          al reino de los tutoriales!
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p class="footer__text">
+      <span class="footer__hearts">♥ ♥ ♥</span><br>
+      © 2026 El Rey de los Tutoriales de Videojuegos — por <a href="#">Antonio Peque</a><br>
+      Hecho con amor y muchas horas de juego
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,844 @@
+/* ============================================
+   EL REY DE LOS TUTORIALES DE VIDEOJUEGOS
+   Estilo Retro / Pixel Art
+   ============================================ */
+
+/* --- Google Font: Press Start 2P --- */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* --- Variables de color 8-bit --- */
+:root {
+  --bg-dark: #0f0f1b;
+  --bg-card: #1a1a2e;
+  --bg-card-hover: #22223a;
+  --primary: #00e5ff;
+  --secondary: #ff6ec7;
+  --accent: #ffe156;
+  --green: #39ff14;
+  --red: #ff3131;
+  --text: #e0e0e0;
+  --text-muted: #8888aa;
+  --border: #33335a;
+  --pixel-shadow: 4px 4px 0px #000;
+  --font-pixel: 'Press Start 2P', monospace, cursive;
+  --max-width: 1100px;
+}
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-pixel);
+  background-color: var(--bg-dark);
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.8;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+/* --- Fondo con estrellas animadas --- */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1px 1px at 30% 60%, rgba(255,255,255,0.3), transparent),
+    radial-gradient(1px 1px at 50% 10%, rgba(255,255,255,0.5), transparent),
+    radial-gradient(1px 1px at 70% 80%, rgba(255,255,255,0.3), transparent),
+    radial-gradient(1px 1px at 90% 40%, rgba(255,255,255,0.4), transparent),
+    radial-gradient(1px 1px at 15% 75%, rgba(255,255,255,0.2), transparent),
+    radial-gradient(1px 1px at 85% 15%, rgba(255,255,255,0.3), transparent),
+    radial-gradient(2px 2px at 45% 45%, rgba(0,229,255,0.3), transparent),
+    radial-gradient(2px 2px at 65% 70%, rgba(255,110,199,0.2), transparent);
+  z-index: -1;
+  animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+/* ============================================
+   HEADER & NAVEGACION
+   ============================================ */
+.header {
+  background: linear-gradient(180deg, #1a1a2e 0%, #0f0f1b 100%);
+  border-bottom: 4px solid var(--primary);
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.header__logo {
+  font-size: 11px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0px var(--red), var(--pixel-shadow);
+  white-space: nowrap;
+}
+
+.header__logo span {
+  color: var(--primary);
+}
+
+.nav__list {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav__link {
+  color: var(--text);
+  font-size: 10px;
+  padding: 6px 12px;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+  position: relative;
+}
+
+.nav__link:hover,
+.nav__link--active {
+  color: var(--accent);
+  border-color: var(--accent);
+  box-shadow: var(--pixel-shadow);
+}
+
+.nav__link--active::after {
+  content: '◄';
+  position: absolute;
+  right: -18px;
+  animation: blink 0.8s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Hamburguesa mobile */
+.nav__toggle {
+  display: none;
+  background: none;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  font-family: var(--font-pixel);
+  font-size: 16px;
+  padding: 6px 10px;
+  cursor: pointer;
+  box-shadow: var(--pixel-shadow);
+}
+
+.nav__toggle:hover {
+  background: var(--primary);
+  color: var(--bg-dark);
+}
+
+/* ============================================
+   MAIN / CONTENIDO
+   ============================================ */
+.main {
+  flex: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 32px 20px;
+  width: 100%;
+}
+
+/* ============================================
+   HERO (Pagina de inicio)
+   ============================================ */
+.hero {
+  text-align: center;
+  padding: 48px 20px;
+  border: 4px solid var(--primary);
+  background: var(--bg-card);
+  box-shadow: var(--pixel-shadow);
+  margin-bottom: 48px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '>>> PRESS START <<<';
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 8px;
+  color: var(--text-muted);
+  animation: blink 1.2s step-end infinite;
+}
+
+.hero__title {
+  font-size: 20px;
+  color: var(--accent);
+  text-shadow: 3px 3px 0px var(--red), 6px 6px 0px rgba(0,0,0,0.5);
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.hero__subtitle {
+  font-size: 10px;
+  color: var(--primary);
+  margin-bottom: 24px;
+}
+
+.hero__author {
+  font-size: 9px;
+  color: var(--secondary);
+}
+
+/* ============================================
+   SECCIONES
+   ============================================ */
+.section {
+  margin-bottom: 48px;
+}
+
+.section__title {
+  font-size: 14px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0px rgba(0,0,0,0.6);
+  margin-bottom: 8px;
+  padding-bottom: 12px;
+  border-bottom: 3px dashed var(--border);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section__title::before {
+  content: '★';
+  color: var(--secondary);
+  animation: blink 1.5s step-end infinite;
+}
+
+.section__description {
+  color: var(--text-muted);
+  font-size: 9px;
+  margin-bottom: 24px;
+}
+
+/* ============================================
+   TARJETAS (tutoriales / guias)
+   ============================================ */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 3px solid var(--border);
+  box-shadow: var(--pixel-shadow);
+  transition: all 0.2s;
+  overflow: hidden;
+}
+
+.card:hover {
+  border-color: var(--primary);
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #000;
+}
+
+.card__img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--border);
+  background: var(--bg-dark);
+}
+
+.card__body {
+  padding: 16px;
+}
+
+.card__tag {
+  display: inline-block;
+  font-size: 7px;
+  padding: 4px 8px;
+  border: 2px solid var(--green);
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.card__tag--guia {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+.card__title {
+  font-size: 11px;
+  color: var(--accent);
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.card__desc {
+  font-size: 8px;
+  color: var(--text-muted);
+  line-height: 2;
+}
+
+.card__link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 8px;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  padding: 6px 12px;
+  transition: all 0.2s;
+}
+
+.card__link:hover {
+  background: var(--primary);
+  color: var(--bg-dark);
+  box-shadow: var(--pixel-shadow);
+}
+
+/* ============================================
+   SOBRE MI
+   ============================================ */
+.about {
+  background: var(--bg-card);
+  border: 3px solid var(--secondary);
+  box-shadow: var(--pixel-shadow);
+  padding: 24px;
+  text-align: center;
+}
+
+.about__title {
+  font-size: 12px;
+  color: var(--secondary);
+  margin-bottom: 12px;
+}
+
+.about__text {
+  font-size: 9px;
+  color: var(--text);
+  line-height: 2.2;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   PAGINA DE LISTADO (tutoriales / guias)
+   ============================================ */
+.page-header {
+  text-align: center;
+  padding: 32px 20px;
+  border: 4px solid var(--primary);
+  background: var(--bg-card);
+  box-shadow: var(--pixel-shadow);
+  margin-bottom: 36px;
+}
+
+.page-header__title {
+  font-size: 18px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0px var(--red);
+  margin-bottom: 10px;
+}
+
+.page-header__desc {
+  font-size: 9px;
+  color: var(--text-muted);
+}
+
+/* Filtros / categorias */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+  justify-content: center;
+}
+
+.filter-btn {
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  padding: 6px 14px;
+  border: 2px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 2px 2px 0px #000;
+}
+
+.filter-btn:hover,
+.filter-btn--active {
+  border-color: var(--primary);
+  color: var(--primary);
+  box-shadow: var(--pixel-shadow);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background: var(--bg-card);
+  border-top: 4px solid var(--primary);
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.footer__text {
+  font-size: 8px;
+  color: var(--text-muted);
+  line-height: 2;
+}
+
+.footer__text a {
+  color: var(--secondary);
+}
+
+.footer__hearts {
+  color: var(--red);
+  animation: blink 2s step-end infinite;
+}
+
+/* ============================================
+   EMPTY STATE
+   ============================================ */
+.empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  border: 3px dashed var(--border);
+}
+
+.empty-state__icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.empty-state__text {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .header__inner {
+    flex-wrap: wrap;
+  }
+
+  .header__logo {
+    font-size: 9px;
+  }
+
+  .nav__toggle {
+    display: block;
+  }
+
+  .nav__list {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 0;
+    border-top: 2px solid var(--border);
+    padding-top: 12px;
+  }
+
+  .nav__list--open {
+    display: flex;
+  }
+
+  .nav__link {
+    display: block;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero__title {
+    font-size: 14px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 11px;
+  }
+
+  .section__title {
+    font-size: 11px;
+  }
+
+  .page-header__title {
+    font-size: 13px;
+  }
+}
+
+/* ============================================
+   PAGINA DE TUTORIAL INDIVIDUAL
+   ============================================ */
+.tutorial__header {
+  background: var(--bg-card);
+  border: 4px solid var(--primary);
+  box-shadow: var(--pixel-shadow);
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.tutorial__back {
+  display: inline-block;
+  font-size: 8px;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  border: 2px solid var(--border);
+  padding: 4px 10px;
+  transition: all 0.2s;
+}
+
+.tutorial__back:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.tutorial__title {
+  font-size: 16px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0px var(--red);
+  margin-top: 12px;
+  margin-bottom: 8px;
+  line-height: 1.8;
+}
+
+.tutorial__meta {
+  font-size: 8px;
+  color: var(--text-muted);
+}
+
+.tutorial__content {
+  max-width: 800px;
+}
+
+.tutorial__section {
+  margin-bottom: 32px;
+}
+
+.tutorial__subtitle {
+  font-size: 12px;
+  color: var(--primary);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px dashed var(--border);
+}
+
+.tutorial__section p {
+  font-size: 9px;
+  line-height: 2.2;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.tutorial__section strong {
+  color: var(--accent);
+}
+
+/* Pasos numerados */
+.tutorial__steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.tutorial__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--bg-card);
+  border: 2px solid var(--border);
+  padding: 14px;
+  box-shadow: 2px 2px 0px #000;
+}
+
+.tutorial__step-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  background: var(--primary);
+  color: var(--bg-dark);
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.tutorial__step p {
+  margin: 0;
+}
+
+/* Tips con icono */
+.tutorial__tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--bg-card);
+  border-left: 4px solid var(--accent);
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.tutorial__tip-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.tutorial__tip p {
+  margin: 0;
+}
+
+/* Weapon cards */
+.weapon-card {
+  background: var(--bg-card);
+  border: 3px solid var(--border);
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: var(--pixel-shadow);
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.weapon-card__img {
+  flex-shrink: 0;
+  width: 120px;
+  height: 60px;
+  background: var(--bg-dark);
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.weapon-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.weapon-card__info {
+  flex: 1;
+  min-width: 0;
+}
+
+.weapon-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.weapon-card__name {
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.weapon-card__tier {
+  font-size: 8px;
+  padding: 3px 10px;
+  border: 2px solid;
+  font-weight: bold;
+}
+
+.weapon-card__tier--s {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.weapon-card__tier--a {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.weapon-card p {
+  font-size: 9px;
+  line-height: 2;
+  color: var(--text);
+}
+
+@media (max-width: 480px) {
+  .weapon-card {
+    flex-direction: column;
+  }
+
+  .weapon-card__img {
+    width: 100%;
+    height: 70px;
+  }
+}
+
+/* Character cards */
+.character-card {
+  background: var(--bg-card);
+  border: 3px solid var(--border);
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: var(--pixel-shadow);
+}
+
+.character-card--recommended {
+  border-color: var(--accent);
+}
+
+.character-card__badge {
+  font-size: 8px;
+  color: var(--accent);
+  margin-bottom: 8px;
+  animation: blink 1.5s step-end infinite;
+}
+
+.character-card__name {
+  font-size: 14px;
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+.character-card__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 8px;
+  color: var(--green);
+  margin-bottom: 14px;
+  font-family: monospace;
+}
+
+.character-card p {
+  font-size: 9px;
+  line-height: 2;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.character-card__tip {
+  font-size: 8px !important;
+  color: var(--accent) !important;
+  border-left: 3px solid var(--accent);
+  padding-left: 10px;
+}
+
+/* Video embebido */
+.tutorial__video {
+  margin: 20px 0;
+  border: 3px solid var(--primary);
+  box-shadow: var(--pixel-shadow);
+  background: var(--bg-dark);
+  overflow: hidden;
+}
+
+.tutorial__video video {
+  display: block;
+  width: 100%;
+  max-height: 500px;
+  object-fit: contain;
+  background: #000;
+}
+
+.tutorial__video-caption {
+  font-size: 8px;
+  color: var(--text-muted);
+  padding: 8px 12px;
+  background: var(--bg-card);
+  border-top: 2px solid var(--border);
+  text-align: center;
+}
+
+/* Loadout box */
+.loadout-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.loadout-slot {
+  background: var(--bg-card);
+  border: 3px solid var(--border);
+  padding: 16px;
+  box-shadow: var(--pixel-shadow);
+}
+
+.loadout-slot__label {
+  font-size: 8px;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.loadout-slot__item {
+  font-size: 12px;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.loadout-slot__desc {
+  font-size: 8px;
+  color: var(--text);
+  line-height: 2;
+}
+
+/* ============================================
+   UTILIDADES
+   ============================================ */
+.text-center { text-align: center; }
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 24px; }
+.mb-1 { margin-bottom: 8px; }
+.mb-2 { margin-bottom: 16px; }
+.mb-3 { margin-bottom: 24px; }

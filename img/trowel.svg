@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" width="96" height="80" shape-rendering="crispEdges">
+  <!-- Trowel (Paleta) - Pixel Art -->
+  <!-- Handle -->
+  <rect x="20" y="26" width="6" height="10" fill="#A0781E"/>
+  <rect x="18" y="34" width="10" height="4" fill="#8B6914"/>
+  <!-- Shaft -->
+  <rect x="22" y="20" width="4" height="6" fill="#888899"/>
+  <!-- Blade -->
+  <rect x="8" y="4" width="30" height="16" fill="#999AAA"/>
+  <rect x="10" y="2" width="26" height="2" fill="#AAAABB"/>
+  <rect x="8" y="4" width="2" height="16" fill="#888899"/>
+  <rect x="36" y="4" width="2" height="16" fill="#888899"/>
+  <!-- Blade shine -->
+  <rect x="12" y="6" width="8" height="2" fill="#CCCCDD"/>
+  <rect x="12" y="10" width="4" height="2" fill="#BBBBCC"/>
+  <!-- Cement/build indicator -->
+  <rect x="40" y="6" width="4" height="4" fill="#39ff14"/>
+  <rect x="42" y="2" width="4" height="4" fill="#39ff14"/>
+  <rect x="44" y="6" width="2" height="2" fill="#2acc0e"/>
+  <!-- Trowel point -->
+  <rect x="20" y="0" width="6" height="2" fill="#AAAABB"/>
+  <rect x="22" y="-2" width="2" height="2" fill="#999AAA"/>
+</svg>

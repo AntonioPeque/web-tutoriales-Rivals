@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 32" width="128" height="64" shape-rendering="crispEdges">
+  <!-- Permafrost - Pixel Art (Ice themed weapon) -->
+  <!-- Stock -->
+  <rect x="2" y="12" width="4" height="6" fill="#1a4a6e"/>
+  <rect x="6" y="10" width="4" height="8" fill="#2266aa"/>
+  <!-- Body -->
+  <rect x="10" y="10" width="20" height="8" fill="#2266aa"/>
+  <rect x="10" y="8" width="20" height="2" fill="#3388cc"/>
+  <!-- Ice crystals on body -->
+  <rect x="14" y="8" width="2" height="2" fill="#aaeeff"/>
+  <rect x="20" y="8" width="2" height="2" fill="#aaeeff"/>
+  <rect x="26" y="8" width="2" height="2" fill="#aaeeff"/>
+  <!-- Magazine -->
+  <rect x="18" y="18" width="6" height="8" fill="#1a4a6e"/>
+  <rect x="20" y="20" width="2" height="4" fill="#00e5ff"/>
+  <!-- Barrel -->
+  <rect x="30" y="11" width="16" height="4" fill="#3388cc"/>
+  <rect x="30" y="15" width="12" height="2" fill="#2266aa"/>
+  <!-- Muzzle with ice -->
+  <rect x="46" y="10" width="8" height="6" fill="#44aadd"/>
+  <rect x="54" y="9" width="4" height="8" fill="#88ddff"/>
+  <!-- Ice particles -->
+  <rect x="58" y="6" width="2" height="2" fill="#aaeeff"/>
+  <rect x="60" y="10" width="2" height="2" fill="#88ddff"/>
+  <rect x="58" y="14" width="2" height="2" fill="#aaeeff"/>
+  <rect x="62" y="8" width="2" height="2" fill="#ccf0ff"/>
+  <rect x="60" y="16" width="2" height="2" fill="#ccf0ff"/>
+  <!-- Frost glow -->
+  <rect x="48" y="8" width="2" height="2" fill="#00e5ff"/>
+  <rect x="50" y="16" width="2" height="2" fill="#00e5ff"/>
+</svg>

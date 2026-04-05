@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tutoriales de videojuegos - Aprende trucos, estrategias y secretos para tus juegos favoritos">
+  <title>Tutoriales — El Rey de los Tutoriales de Videojuegos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        🎮 <span>El Rey</span> de los Tutoriales
+      </a>
+      <button class="nav__toggle" aria-label="Abrir menu" id="navToggle">☰</button>
+      <nav>
+        <ul class="nav__list" id="navList">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="tutoriales.html" class="nav__link nav__link--active">Tutoriales</a></li>
+          <li><a href="guias.html" class="nav__link">Guias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== CONTENIDO ========== -->
+  <main class="main">
+    <div class="page-header">
+      <h1 class="page-header__title">🕹️ Tutoriales</h1>
+      <p class="page-header__desc">Aprende trucos, estrategias y secretos para dominar tus juegos favoritos</p>
+    </div>
+
+    <!-- Filtros por categoria -->
+    <div class="filters">
+      <button class="filter-btn filter-btn--active" data-filter="todos">Todos</button>
+      <button class="filter-btn" data-filter="movimiento">Movimiento</button>
+      <button class="filter-btn" data-filter="armas">Armas</button>
+      <button class="filter-btn" data-filter="aim">Aim</button>
+      <button class="filter-btn" data-filter="loadout">Loadout</button>
+      <button class="filter-btn" data-filter="trucos">Trucos</button>
+    </div>
+
+    <!-- Listado de tutoriales -->
+    <div class="cards" id="tutorialesGrid">
+
+      <article class="card" data-category="trucos">
+        <div class="card__img" style="background: linear-gradient(135deg, #2e1a2e, #691b50); display:flex; align-items:center; justify-content:center; font-size:40px;">💣</div>
+        <div class="card__body">
+          <span class="card__tag">Trucos</span>
+          <h3 class="card__title">Granada Boost: Propulsate por los Aires</h3>
+          <p class="card__desc">Usa la explosion de tu propia granada para salir volando y llegar a posiciones imposibles. Con video incluido.</p>
+          <a href="tutoriales/granada-boost.html" class="card__link">Ver tutorial + video →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="movimiento">
+        <div class="card__img" style="background: linear-gradient(135deg, #1a1a2e, #2d1b69); display:flex; align-items:center; justify-content:center; font-size:40px;">🏃</div>
+        <div class="card__body">
+          <span class="card__tag">Movimiento</span>
+          <h3 class="card__title">Como Moverte Como un Pro en Rivals</h3>
+          <p class="card__desc">Domina el slide-jump, strafing y tecnicas de movimiento avanzado para ser un blanco imposible de acertar.</p>
+          <a href="tutoriales/movimiento-pro.html" class="card__link">Leer tutorial →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="armas">
+        <div class="card__img" style="background: linear-gradient(135deg, #1a2e1a, #1b6929); display:flex; align-items:center; justify-content:center; font-size:40px;">🔫</div>
+        <div class="card__body">
+          <span class="card__tag">Armas</span>
+          <h3 class="card__title">Las Mejores Armas de Rivals</h3>
+          <p class="card__desc">Tier list actualizada: Burst Rifle, M4A1, Sniper, Katana y mas. Descubre cuales son las top y como usarlas.</p>
+          <a href="tutoriales/mejores-armas.html" class="card__link">Leer tutorial →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="aim">
+        <div class="card__img" style="background: linear-gradient(135deg, #2e1a1a, #69291b); display:flex; align-items:center; justify-content:center; font-size:40px;">🎯</div>
+        <div class="card__body">
+          <span class="card__tag">Aim</span>
+          <h3 class="card__title">Como Mejorar tu Punteria</h3>
+          <p class="card__desc">Ajusta tu sensibilidad, practica en el training range y aprende la rutina diaria para mejorar tu aim.</p>
+          <a href="tutoriales/mejorar-punteria.html" class="card__link">Leer tutorial →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="loadout">
+        <div class="card__img" style="background: linear-gradient(135deg, #2e2e1a, #69631b); display:flex; align-items:center; justify-content:center; font-size:40px;">🎒</div>
+        <div class="card__body">
+          <span class="card__tag">Loadout</span>
+          <h3 class="card__title">El Mejor Loadout para Empezar</h3>
+          <p class="card__desc">AR + Exogun + Dagas: el combo perfecto para principiantes. Y que cambiar cuando vayas mejorando.</p>
+          <a href="tutoriales/loadout-principiante.html" class="card__link">Leer tutorial →</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p class="footer__text">
+      <span class="footer__hearts">♥ ♥ ♥</span><br>
+      © 2026 El Rey de los Tutoriales de Videojuegos — por <a href="#">Antonio Peque</a><br>
+      Hecho con amor y muchas horas de juego
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

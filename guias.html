@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guias completas de videojuegos - Walkthroughs, coleccionables, logros y todo lo que necesitas para completar tus juegos al 100%">
+  <title>Guias — El Rey de los Tutoriales de Videojuegos</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        🎮 <span>El Rey</span> de los Tutoriales
+      </a>
+      <button class="nav__toggle" aria-label="Abrir menu" id="navToggle">☰</button>
+      <nav>
+        <ul class="nav__list" id="navList">
+          <li><a href="index.html" class="nav__link">Inicio</a></li>
+          <li><a href="tutoriales.html" class="nav__link">Tutoriales</a></li>
+          <li><a href="guias.html" class="nav__link nav__link--active">Guias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== CONTENIDO ========== -->
+  <main class="main">
+    <div class="page-header">
+      <h1 class="page-header__title">📖 Guias</h1>
+      <p class="page-header__desc">Guias completas paso a paso para completar tus juegos al 100%</p>
+    </div>
+
+    <!-- Filtros por tipo de guia -->
+    <div class="filters">
+      <button class="filter-btn filter-btn--active" data-filter="todos">Todas</button>
+      <button class="filter-btn" data-filter="personajes">Personajes</button>
+      <button class="filter-btn" data-filter="loadout">Loadout</button>
+    </div>
+
+    <!-- Listado de guias -->
+    <div class="cards" id="guiasGrid">
+
+      <article class="card" data-category="personajes">
+        <div class="card__img" style="background: linear-gradient(135deg, #1a1a2e, #4a1b69); display:flex; align-items:center; justify-content:center; font-size:40px;">👾</div>
+        <div class="card__body">
+          <span class="card__tag card__tag--guia">Personajes</span>
+          <h3 class="card__title">Mejores Personajes para Empezar en Rivals</h3>
+          <p class="card__desc">Alpha, Nova, Blaze o Viper: cual elegir segun tu nivel y estilo de juego. Con stats y consejos para cada uno.</p>
+          <a href="tutoriales/personajes-principiantes.html" class="card__link">Leer guia →</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="loadout">
+        <div class="card__img" style="background: linear-gradient(135deg, #2e2e1a, #69631b); display:flex; align-items:center; justify-content:center; font-size:40px;">🎒</div>
+        <div class="card__body">
+          <span class="card__tag card__tag--guia">Loadout</span>
+          <h3 class="card__title">El Mejor Loadout para Principiantes</h3>
+          <p class="card__desc">El equipo recomendado para tus primeras 30 partidas y cuando cambiar a opciones mas avanzadas.</p>
+          <a href="tutoriales/loadout-principiante.html" class="card__link">Leer guia →</a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p class="footer__text">
+      <span class="footer__hearts">♥ ♥ ♥</span><br>
+      © 2026 El Rey de los Tutoriales de Videojuegos — por <a href="#">Antonio Peque</a><br>
+      Hecho con amor y muchas horas de juego
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
